@@ -1,86 +1,106 @@
-E-Commerce Return & Refund Analysis
+# 📊 E-Commerce Return & Refund Analysis
 
-About the Project
+**Power BI Dashboard | Excel | DAX**
 
-I created this project to analyze product returns and refunds in an e-commerce business using Power BI. The main aim was to understand how often customers return products, how much money is refunded, and which products or categories have higher return rates.
+An interactive Power BI project focused on analyzing e-commerce orders, product returns, refund amounts, and return reasons. This project explores return trends and product-level performance to understand where returns are happening and what factors may be associated with them.
 
-I used Excel as the source dataset and Power BI to clean, analyze, and visualize the data. I also used DAX to create measures for the KPIs and other calculations used in the dashboard.
+---
 
-Dashboard
+## 📌 Project Overview
 
-The report contains two pages:
+I developed this dashboard using an e-commerce dataset for 2025. The report provides an overview of order performance, return rates, refund amounts, and product return patterns.
 
-1. Executive Summary
+The main purpose of this analysis is to identify frequently returned products, understand common return reasons, compare sales channels, and explore the relationship between discounts and product returns.
 
-Total Orders
+## 🎯 Key Performance Indicators
 
-Returned Orders
+| KPI | Result |
+|---|---:|
+| Total Orders | 3,100 |
+| Returned Orders | 745 |
+| Return Rate | 24.03% |
+| Refund Amount | 3.82M |
+| Returned Units | 1,113 |
+| Average Return Days | 14.88 |
 
-Return Rate
+## 📈 Dashboard Preview
 
-Refund Amount
+### 1. Executive Summary
 
-Monthly Refund Amount Trend
+Provides an overall view of return and refund performance.
 
-Returned Units by Sales Channel
+**Key visuals:**
+- Total Orders, Returned Orders, Return Rate and Refund Amount
+- Monthly Refund Amount Trend
+- Returned Units by Sales Channel
+- Returned Units and Total Orders by Category
+- Return Reason Pareto Analysis
 
-Returned Units and Total Orders by Category
+![Executive Summary](Screenshots/Executive_Summary.png)
 
-Return Reason Pareto Analysis
+### 2. Product Diagnostics
 
-2. Product Diagnostics
+Focuses on product-level return performance and possible return patterns.
 
-Top Return Category
+**Key visuals:**
+- Top Return Category and Top Return Reason
+- Average Return Days
+- Average Discount vs Return Rate
+- Return Reason Analysis by Product Subcategory
+- Product-level Return Analysis
 
-Top Return Reason
+![Product Diagnostics](Screenshots/Product_Diagnostics.png)
 
-Average Return Days
+## 🔍 Key Findings
 
-Average Discount vs Return Rate
+Based on the dashboard analysis:
 
-Return Reason Analysis by Product Subcategory
+- **Fashion** is the top return category.
+- **Product Not As Expected** is the most common return reason.
+- The overall return rate is **24.03%**.
+- A total of **1,113 units** were returned.
+- The average return time is **14.88 days**.
+- The return reason Pareto analysis highlights the reasons contributing most to returned units.
 
-Product-level Return Analysis
+## 🛠️ Tools & Technologies
 
-Tools Used
+| Tool | Usage |
+|---|---|
+| Microsoft Excel | Dataset |
+| Power BI | Dashboard development and visualization |
+| DAX | Measures, KPIs and calculations |
 
-Microsoft Excel
+## 🧮 DAX & Analysis
 
-Power BI
+Created DAX measures for:
 
-DAX
+- Total Orders and Returned Orders
+- Return Rate and Returned Units
+- Refund Amount
+- Month-over-Month Growth
+- Cumulative Return Percentage
+- Return Reason Ranking
+- Top Return Category and Top Return Reason
+- Average Discount
+- Product Return Rate Conditional Formatting
 
-Key Findings
+For the complete formulas and explanations, see **[DAX Measures](DAX_Measures.md)**.
 
-Based on the dashboard:
+## 📂 Project Files
 
-Total Orders: 3,100
+| File | Description |
+|---|---|
+| `return_refund_analysis.pbix` | Power BI dashboard |
+| Excel dataset | Source data |
+| `DAX_Measures.md` | DAX calculations |
+| `Return_Refund_Analysis_Presentation.pptx` | Project presentation |
 
-Returned Orders: 745
+## 💡 What I Learned
 
-Return Rate: 24.03%
+Working on this project helped me improve my understanding of DAX, data modeling, KPI development, time-intelligence calculations, and interactive dashboard design.
 
-Refund Amount: 3.82M
+It also gave me practical experience in analyzing business problems and presenting findings through data visualization.
 
-Returned Units: 1,113
+---
 
-Average Return Days: 14.88
-
-Highest Return Category: Fashion
-
-Most Common Return Reason: Product Not As Expected
-
-Project Files
-
-return_refund_analysis.pbix – Power BI dashboard
-
-Excel dataset – Source data used for the analysis
-
-DAX_Measures.md – DAX calculations used in the project
-
-Return_Refund_Analysis_Presentation.pptx – Project presentation
-
-What I Learned
-
-While working on this project, I practised creating DAX measures, building interactive dashboards, using time-intelligence calculations, analyzing return reasons, and presenting business data through visualizations.
-
+**Thanks for checking out my project!**
