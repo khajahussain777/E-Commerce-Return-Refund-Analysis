@@ -1,4 +1,4 @@
-# 📊 E-Commerce Return & Refund Analysis
+#  E-Commerce Return & Refund Analysis
 
 **Power BI Dashboard | Excel | DAX**
 
@@ -6,13 +6,13 @@ An interactive Power BI project focused on analyzing e-commerce orders, product 
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 I developed this dashboard using an e-commerce dataset for 2025. The report provides an overview of order performance, return rates, refund amounts, and product return patterns.
 
 The main purpose of this analysis is to identify frequently returned products, understand common return reasons, compare sales channels, and explore the relationship between discounts and product returns.
 
-## 🎯 Key Performance Indicators
+##  Key Performance Indicators
 
 | KPI | Result |
 |---|---:|
@@ -23,7 +23,7 @@ The main purpose of this analysis is to identify frequently returned products, u
 | Returned Units | 1,113 |
 | Average Return Days | 14.88 |
 
-## 📈 Dashboard Preview
+##  Dashboard Preview
 
 ### 1. Executive Summary
 
@@ -36,7 +36,7 @@ Provides an overall view of return and refund performance.
 - Returned Units and Total Orders by Category
 - Return Reason Pareto Analysis
 
-![Executive Summary](Screenshots/Executive_Summary.png)
+<img width="1920" height="1080" alt="Executive_Summary" src="https://github.com/user-attachments/assets/c042f50f-466d-4ece-9b52-35657e2b5e8e" />
 
 ### 2. Product Diagnostics
 
@@ -49,9 +49,11 @@ Focuses on product-level return performance and possible return patterns.
 - Return Reason Analysis by Product Subcategory
 - Product-level Return Analysis
 
-![Product Diagnostics](Screenshots/Product_Diagnostics.png)
+<img width="1920" height="1080" alt="Product_Diagnostics" src="https://github.com/user-attachments/assets/d2e14aff-4be4-4942-a555-b7889833dca6" />
 
-## 🔍 Key Findings
+
+
+##  Key Findings
 
 Based on the dashboard analysis:
 
@@ -62,7 +64,7 @@ Based on the dashboard analysis:
 - The average return time is **14.88 days**.
 - The return reason Pareto analysis highlights the reasons contributing most to returned units.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Tool | Usage |
 |---|---|
@@ -70,7 +72,7 @@ Based on the dashboard analysis:
 | Power BI | Dashboard development and visualization |
 | DAX | Measures, KPIs and calculations |
 
-## 🧮 DAX & Analysis
+##  DAX & Analysis
 
 Created DAX measures for:
 
@@ -86,7 +88,7 @@ Created DAX measures for:
 
 For the complete formulas and explanations, see **[DAX Measures](DAX_Measures.md)**.
 
-## 📂 Project Files
+##  Project Files
 
 | File | Description |
 |---|---|
@@ -95,12 +97,3 @@ For the complete formulas and explanations, see **[DAX Measures](DAX_Measures.md
 | `DAX_Measures.md` | DAX calculations |
 | `Return_Refund_Analysis_Presentation.pptx` | Project presentation |
 
-## 💡 What I Learned
-
-Working on this project helped me improve my understanding of DAX, data modeling, KPI development, time-intelligence calculations, and interactive dashboard design.
-
-It also gave me practical experience in analyzing business problems and presenting findings through data visualization.
-
----
-
-**Thanks for checking out my project!**
