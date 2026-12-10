@@ -108,19 +108,4 @@ These are things I would flag to a business team based on the dashboard, not gua
 - DAX (measures)
 - Excel (source data)
 
-## Repo contents
-```
-├── README.md
-├── return_refund_analysis.pbix
-├── data/
-│   └── Ecommerce_Returns_Refunds_Raw_Dataset_2025.xlsx
-├── dax/
-│   └── DAX_Measures.md
-├── presentation/
-│   └── Return_Refund_Analysis_Presentation.pptx
-└── screenshots/
-    ├── executive-summary.png
-    └── product-diagnostics.png
-```
-
 
