@@ -1,9 +1,8 @@
 # E-Commerce Return & Refund Analysis
 
-A two-page Power BI dashboard that looks at where an online store loses money to returns, and why.
+An online store was getting products back but couldn't say why. This dashboard analyses a year of orders (2025) to show which categories, products and return reasons are behind the returns and where the refund money is going.
 
-I built this as a learning project to practise the full Power BI workflow on one dataset: cleaning in Power Query, building a star schema, writing DAX, and turning the result into something a business person could act on.
-
+Result: about 1 in 4 orders (24.03%) was returned, costing ₹3.82M in refunds. Three reasons account for roughly 56% of returned units, so the fixes can be focused rather than spread across everything.
 ---
 
 ## The problem
