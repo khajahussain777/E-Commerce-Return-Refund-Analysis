@@ -1,9 +1,10 @@
 # E-Commerce Return & Refund Analysis
 
+
 An online store was getting products back but couldn't say why. This dashboard analyses a year of orders (2025) to show which categories, products and return reasons are behind the returns and where the refund money is going.
 
-Result: about 1 in 4 orders (24.03%) was returned, costing ₹3.82M in refunds. Three reasons account for roughly 56% of returned units, so the fixes can be focused rather than spread across everything.
----
+**Result:** about 1 in 4 orders (24.03%) was returned, costing ₹3.82M in refunds. Three reasons account for roughly 56% of returned units, so the fixes can be focused rather than spread across everything.
+
 
 ## The problem
 
